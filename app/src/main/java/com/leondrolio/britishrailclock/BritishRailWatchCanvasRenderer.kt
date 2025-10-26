@@ -52,8 +52,8 @@ class BritishRailWatchCanvasRenderer(
         val nanosecondOfDay = currentTime.toNanoOfDay()
         val nanosecondsInAMinute = 60000000000;
 
-        val hour = currentTime.hour;
-        val minute = currentTime.minute;
+        val hour = currentTime.hour.toString();
+        val minute = currentTime.minute.toString().padStart(2, '0');
 
         val secondRotation = nanosecondOfDay.rem(nanosecondsInAMinute) * (360.0f / nanosecondsInAMinute) + 180
 
