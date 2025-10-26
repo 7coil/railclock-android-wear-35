@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="rail_background_colour">#000000</color>
+    <color name="rail_dial_colour">#E30613</color>
+    <color name="rail_text_colour">#FFFFFF</color>
+</resources>
